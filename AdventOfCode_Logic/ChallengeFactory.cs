@@ -24,6 +24,8 @@ namespace AdventOfCode_Logic
                 case "DAY02-P2": challenge = new Day02P2(); break;
                 case "DAY03-P1": challenge = new Day03P1(); break;
                 case "DAY03-P2": challenge = new Day03P2(); break;
+                case "DAY04-P1": challenge = new Day04P1(); break;
+                case "DAY04-P2": challenge = new Day04P2(); break;
             }
 
             return challenge;
