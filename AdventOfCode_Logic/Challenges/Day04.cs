@@ -9,11 +9,6 @@ namespace AdventOfCode_Logic.Challenges
     public abstract class Day04 : IChallenge
     {
         /// <summary>
-        /// Available colors.
-        /// </summary>
-        protected const string Colors = "roygbv";
-
-        /// <summary>
         /// Character representing a missing part in a barcode.
         /// </summary>
         protected const char MissingPart = '?';
