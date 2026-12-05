@@ -1,6 +1,4 @@
-﻿using System.ComponentModel;
-
-namespace AdventOfCode_Logic.Challenges
+﻿namespace AdventOfCode_Logic.Challenges
 {
     #region ----- Main logic -----
     /// <summary>
@@ -8,8 +6,10 @@ namespace AdventOfCode_Logic.Challenges
     /// </summary>
     public abstract class Day03 : IChallenge
     {
+        /// <summary>
+        /// Character representing a tree.
+        /// </summary>
         protected const char Tree = '#';
-        protected const char Ground = '.';
 
         public abstract string Execute(string inputFile);
 

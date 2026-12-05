@@ -6,6 +6,9 @@
     /// </summary>
     public abstract class Day02 : IChallenge
     {
+        /// <summary>
+        /// Pattern of the waypoints.
+        /// </summary>
         protected const string Pattern = "roygbv";
 
         public abstract string Execute(string inputFile);
